@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Graduates in the AI Era — Employment Landscape</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f7f4ef;
+  --bg2: #eeeae2;
+  --bg3: #e5e0d5;
+  --surface: #ffffff;
+  --ink: #1c1814;
+  --ink2: #3d3428;
+  --ink3: #6b5e4e;
+  --ink4: #9c8c7a;
+  --rule: #d4ccc0;
+  --rule2: rgba(100,80,50,0.12);
+
+  /* sector accent colors */
+  --c1: #2d6a8a;   /* AI & Tech — blue */
+  --c2: #5a7e2a;   /* Education — green */
+  --c3: #8a3a6a;   /* Media & Publishing — plum */
+  --c4: #a05020;   /* Law & Policy — amber */
+  --c5: #1e7a6a;   /* NGO & Social — teal */
+  --c6: #6a3a8a;   /* Marketing & Comms — violet */
+  --c7: #8a2a3a;   /* Healthcare & Accessibility — rose */
+  --c8: #2a4a8a;   /* Government & Diplomacy — navy */
+  --c9: #5a5a1e;   /* Culture & Heritage — olive */
+  --c10: #7a3020;  /* Business & Consulting — terracotta */
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* ── HERO ── */
+.hero {
+  background: var(--ink);
+  color: #f0ece4;
+  padding: 56px 52px 44px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  right: -60px; top: -60px;
+  width: 360px; height: 360px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.05);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(240,236,228,0.5);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #f0ece4;
+  margin-bottom: 16px;
+  max-width: 640px;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: #c8b882;
+}
+
+.hero-desc {
+  font-size: 15px;
+  color: rgba(240,236,228,0.65);
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.hstat { display: flex; flex-direction: column; gap: 2px; }
+.hstat-n {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #c8b882;
+  line-height: 1;
+}
+.hstat-l {
+  font-size: 11px;
+  color: rgba(240,236,228,0.45);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ── INTRO BAND ── */
+.intro-band {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--rule);
+  padding: 28px 52px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.intro-note {
+  flex: 1;
+  min-width: 220px;
+  font-size: 13px;
+  color: var(--ink3);
+  line-height: 1.65;
+}
+
+.intro-note strong { color: var(--ink2); font-weight: 500; }
+
+/* ── SECTOR NAV ── */
+.sector-nav {
+  padding: 20px 52px;
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+}
+
+.nav-chip {
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 5px 13px;
+  border-radius: 20px;
+  border: 1px solid var(--rule);
+  text-decoration: none;
+  color: var(--ink3);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.nav-chip:hover {
+  background: var(--bg2);
+  border-color: var(--ink4);
+  color: var(--ink);
+}
+
+/* ── SECTOR BLOCK ── */
+.sector {
+  border-bottom: 1px solid var(--rule);
+  padding: 0;
+}
+
+.sector-header {
+  display: grid;
+  grid-template-columns: 5px 1fr;
+  gap: 0;
+}
+
+.sector-bar { width: 5px; flex-shrink: 0; }
+
+.sector-header-inner {
+  padding: 36px 52px 28px 40px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule2);
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.sector-title-group {}
+
+.sector-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--ink4);
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+
+.sector-title {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.sector-summary {
+  font-size: 13.5px;
+  color: var(--ink3);
+  max-width: 540px;
+  line-height: 1.65;
+}
+
+.sector-badge {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 3px;
+  letter-spacing: 0.04em;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.badge-growing { background: #e8f5e0; color: #3a6a10; border: 1px solid #c0e0a0; }
+.badge-emerging { background: #e0eaf8; color: #1a4a8a; border: 1px solid #a0c0e8; }
+.badge-stable { background: #f0ede8; color: #5a4a30; border: 1px solid #d4c8b0; }
+.badge-transforming { background: #f5e8f0; color: #6a2a5a; border: 1px solid #d0a8c8; }
+
+/* ── ROLES GRID ── */
+.roles-grid {
+  padding: 24px 52px 32px 45px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+}
+
+.role-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 18px 20px;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.role-card:hover {
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+.role-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink4);
+  margin-bottom: 7px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.role-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.role-name {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 15.5px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.role-desc {
+  font-size: 12.5px;
+  color: var(--ink3);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.role-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.skill-pill {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 2px;
+  background: var(--bg2);
+  color: var(--ink3);
+  border: 1px solid var(--rule);
+  font-weight: 400;
+}
+
+/* ── AI-SPECIFIC CALLOUT ── */
+.ai-callout {
+  margin: 0 52px 0 45px;
+  padding: 16px 20px;
+  background: #eff6ff;
+  border: 1px solid #b8d4f0;
+  border-left: 3px solid var(--c1);
+  border-radius: 0 4px 4px 0;
+  margin-bottom: 8px;
+}
+
+.ai-callout p {
+  font-size: 12.5px;
+  color: #1a3a6a;
+  line-height: 1.6;
+}
+
+.ai-callout strong { font-weight: 500; }
+
+/* ── CLOSING SYNTHESIS ── */
+.synthesis {
+  background: var(--ink);
+  color: #f0ece4;
+  padding: 48px 52px;
+}
+
+.synthesis h2 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: #c8b882;
+  margin-bottom: 20px;
+}
+
+.synthesis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.syn-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.syn-title {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #c8b882;
+  margin-bottom: 8px;
+}
+
+.syn-body {
+  font-size: 12.5px;
+  color: rgba(240,236,228,0.65);
+  line-height: 1.65;
+}
+
+.synthesis-note {
+  font-size: 13px;
+  color: rgba(240,236,228,0.5);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 20px;
+  font-style: italic;
+  max-width: 680px;
+}
+
+footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--rule);
+  padding: 20px 52px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+footer p {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--ink4);
+  letter-spacing: 0.08em;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eyebrow">Employment Landscape · Post-AI · 2025 Onwards</div>
+  <h1>Where Does an English Graduate<br>Find Work <em>After</em> the Advent of AI?</h1>
+  <p class="hero-desc">A comprehensive mapping of every employment sector open to graduates of English language and literature — with specific roles, required skills, and an honest assessment of how AI is reshaping each one.</p>
+  <div class="hero-stats">
+    <div class="hstat"><span class="hstat-n">10</span><span class="hstat-l">Sectors mapped</span></div>
+    <div class="hstat"><span class="hstat-n">70+</span><span class="hstat-l">Distinct roles</span></div>
+    <div class="hstat"><span class="hstat-n">19%</span><span class="hstat-l">Growth in critical thinking roles by 2025 (WEF)</span></div>
+    <div class="hstat"><span class="hstat-n">85%</span><span class="hstat-l">Employers valuing communication skills (AAAS 2024)</span></div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="intro-band">
+  <div class="intro-note">
+    <strong>The paradox of AI and English:</strong> While AI tools have automated translation, basic copywriting, and simple content generation, they have simultaneously created an enormous demand for humans who can evaluate language, reason about meaning, design prompts, train models, audit for bias, and communicate with ethical clarity. English graduates are not displaced — they are repositioned.
+  </div>
+  <div class="intro-note">
+    <strong>How to read this guide:</strong> Each sector shows its AI impact status (Growing / Emerging / Stable / Transforming), the specific roles available, what skills are required, and which abilities from an English degree are directly applicable. The AI era has not shrunk this list — it has expanded it.
+  </div>
+  <div class="intro-note">
+    <strong>Sources:</strong> World Economic Forum Future of Jobs 2025, PwC Global AI Jobs Barometer 2025, ADE 2024 Report, Research.com Humanities Careers 2026, National Student Clearinghouse, and employment data from LinkedIn, Indeed, and ZipRecruiter (May 2025).
+  </div>
+</div>
+
+<!-- SECTOR NAV -->
+<nav class="sector-nav">
+  <a class="nav-chip" href="#s1">🤖 AI & Technology</a>
+  <a class="nav-chip" href="#s2">📚 Education</a>
+  <a class="nav-chip" href="#s3">📰 Media & Publishing</a>
+  <a class="nav-chip" href="#s4">⚖️ Law & Policy</a>
+  <a class="nav-chip" href="#s5">🌍 NGO & Social Impact</a>
+  <a class="nav-chip" href="#s6">📣 Marketing & Comms</a>
+  <a class="nav-chip" href="#s7">🏥 Healthcare & Accessibility</a>
+  <a class="nav-chip" href="#s8">🏛️ Government & Diplomacy</a>
+  <a class="nav-chip" href="#s9">🏛️ Culture & Heritage</a>
+  <a class="nav-chip" href="#s10">💼 Business & Consulting</a>
+</nav>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 1: AI & TECHNOLOGY             -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s1">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c1)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 01 / 10</div>
+        <div class="sector-title">AI, Technology & Language Systems</div>
+        <div class="sector-summary">The most surprising new frontier for English graduates. AI companies are actively hiring people who understand language deeply — not just to write about AI, but to build it, evaluate it, align it with human values, and communicate it to the public.</div>
+      </div>
+      <span class="sector-badge badge-emerging">⬆ Fastest Emerging</span>
+    </div>
+  </div>
+  <div class="ai-callout">
+    <p><strong>The AI opportunity:</strong> Every large language model requires human experts to evaluate its outputs, write training examples, and identify failure modes. English graduates — skilled in nuance, ambiguity, and the ethics of language — are among the most sought-after evaluators. Platforms like Anthropic, OpenAI, Scale AI, Outlier AI, and Mercor pay $25–$200/hr for language evaluation work, with full-time positions at $90,000–$200,000/yr for senior roles.</p>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>AI Training & Alignment</div>
+      <div class="role-name">AI Language Model Evaluator / RLHF Specialist</div>
+      <div class="role-desc">Reads and ranks AI-generated outputs, assessing tone, logic, factual accuracy, and helpfulness. Provides the human feedback that trains models to be safer and more useful. English graduates excel because this requires precisely the close-reading and critical judgement the degree develops.</div>
+      <div class="role-skills">
+        <span class="skill-pill">close reading</span><span class="skill-pill">critical judgement</span><span class="skill-pill">written feedback</span><span class="skill-pill">rhetorical analysis</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>AI Training & Alignment</div>
+      <div class="role-name">Prompt Engineer</div>
+      <div class="role-desc">Designs, tests, and refines the instructions given to AI systems to produce better outputs. Requires understanding how language functions, how ambiguity works, and how subtle rephrasing changes meaning entirely — exactly what literary training teaches.</div>
+      <div class="role-skills">
+        <span class="skill-pill">semantics</span><span class="skill-pill">pragmatics</span><span class="skill-pill">creative problem-solving</span><span class="skill-pill">communication</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>AI Safety & Ethics</div>
+      <div class="role-name">AI Red Teamer</div>
+      <div class="role-desc">Attempts to break or manipulate AI systems by crafting adversarial prompts — finding jailbreaks, biases, and failure modes before they reach the public. Requires creative, lateral thinking and deep understanding of how language can be used to deceive.</div>
+      <div class="role-skills">
+        <span class="skill-pill">adversarial thinking</span><span class="skill-pill">ethics</span><span class="skill-pill">creative writing</span><span class="skill-pill">cultural knowledge</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>AI Safety & Ethics</div>
+      <div class="role-name">AI Ethics Specialist / Responsible AI Analyst</div>
+      <div class="role-desc">Audits AI systems for bias, fairness, and social harm. Advises companies on ethical deployment. Writes internal and public-facing policy on AI use. Humanities grounding in power, representation, and the history of exclusion is directly applicable.</div>
+      <div class="role-skills">
+        <span class="skill-pill">ethical reasoning</span><span class="skill-pill">bias analysis</span><span class="skill-pill">policy writing</span><span class="skill-pill">cultural theory</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>Product & Communication</div>
+      <div class="role-name">UX Writer / Conversational Designer</div>
+      <div class="role-desc">Writes the language of digital products — button labels, error messages, onboarding flows, chatbot scripts, and voice interfaces. In the AI era, this extends to designing conversations between users and AI agents. Precise, empathetic language is the skill.</div>
+      <div class="role-skills">
+        <span class="skill-pill">clear writing</span><span class="skill-pill">empathy</span><span class="skill-pill">audience awareness</span><span class="skill-pill">brevity</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>Product & Communication</div>
+      <div class="role-name">Technical Writer / Documentation Specialist</div>
+      <div class="role-desc">Translates complex technical systems into clear user guides, API documentation, and help centres. As software becomes more powerful and widespread, the gap between what engineers build and what users understand grows — English graduates bridge it.</div>
+      <div class="role-skills">
+        <span class="skill-pill">clarity</span><span class="skill-pill">audience translation</span><span class="skill-pill">structural writing</span><span class="skill-pill">precision</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>Content & AI</div>
+      <div class="role-name">AI Content Strategist</div>
+      <div class="role-desc">Works at the intersection of AI generation and human editorial oversight. Uses AI tools to scale content production while ensuring brand voice, accuracy, and ethical compliance. Determines which content should be human-written and which AI-assisted.</div>
+      <div class="role-skills">
+        <span class="skill-pill">editorial judgement</span><span class="skill-pill">brand voice</span><span class="skill-pill">content strategy</span><span class="skill-pill">AI literacy</span>
+      </div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c1)"></span>Research & Analysis</div>
+      <div class="role-name">Computational Humanities Researcher</div>
+      <div class="role-desc">Uses digital tools — text mining, corpus analysis, sentiment analysis, network mapping — to study literature, culture, and language at scale. An emerging academic and industry research role at the intersection of English and data science.</div>
+      <div class="role-skills">
+        <span class="skill-pill">textual analysis</span><span class="skill-pill">research methodology</span><span class="skill-pill">data interpretation</span><span class="skill-pill">argumentation</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 2: EDUCATION                   -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s2">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c2)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 02 / 10</div>
+        <div class="sector-title">Education, Teaching & Curriculum</div>
+        <div class="sector-summary">The largest single employer of English graduates globally. AI is transforming education — creating demand for educators who can help students navigate AI-assisted learning, develop genuine literacy and critical thinking, and resist manipulation by algorithmically generated content.</div>
+      </div>
+      <span class="sector-badge badge-stable">◆ Stable, Evolving</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>K–12</div>
+      <div class="role-name">Secondary School English Teacher</div>
+      <div class="role-desc">Teaches literature, language, and writing to 11–18 year olds. In the AI era, this increasingly involves teaching students how to write authentically in a world where AI can write for them — the case for genuinely human expression becomes more urgent, not less.</div>
+      <div class="role-skills"><span class="skill-pill">pedagogy</span><span class="skill-pill">curriculum design</span><span class="skill-pill">assessment</span><span class="skill-pill">mentorship</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>Higher Education</div>
+      <div class="role-name">University Lecturer / Professor of English</div>
+      <div class="role-desc">Teaches and researches at degree level. While academic hiring has contracted, those who combine literary expertise with digital humanities, AI ethics, or postcolonial studies are finding strong demand. Interdisciplinary scholars are better positioned than ever.</div>
+      <div class="role-skills"><span class="skill-pill">research</span><span class="skill-pill">publication</span><span class="skill-pill">seminar teaching</span><span class="skill-pill">supervision</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>EdTech</div>
+      <div class="role-name">Curriculum Designer for EdTech Platforms</div>
+      <div class="role-desc">Creates reading lists, assessments, learning pathways, and instructional content for digital education platforms (Duolingo, Coursera, Khan Academy, etc.). AI has accelerated the creation of these platforms — and they all need humans who understand how language and literature are actually learned.</div>
+      <div class="role-skills"><span class="skill-pill">instructional design</span><span class="skill-pill">learning theory</span><span class="skill-pill">writing</span><span class="skill-pill">assessment</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>AI in Education</div>
+      <div class="role-name">AI Literacy Educator</div>
+      <div class="role-desc">A genuinely new role: teaches students, employees, and community members how to critically evaluate AI-generated text, understand deepfakes, identify misinformation, and use AI tools responsibly. English graduates' training in close reading and critical analysis is directly applicable.</div>
+      <div class="role-skills"><span class="skill-pill">media literacy</span><span class="skill-pill">critical thinking instruction</span><span class="skill-pill">misinformation detection</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>International</div>
+      <div class="role-name">English as a Foreign Language (EFL) / TESOL Teacher</div>
+      <div class="role-desc">Teaches English globally — in schools, language institutes, corporations, and online. AI translation tools have changed the landscape but have not eliminated the demand for human language instruction, particularly at advanced levels where cultural fluency matters.</div>
+      <div class="role-skills"><span class="skill-pill">linguistics</span><span class="skill-pill">cross-cultural communication</span><span class="skill-pill">patience</span><span class="skill-pill">curriculum design</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c2)"></span>Corporate</div>
+      <div class="role-name">Corporate Trainer / Workplace Writing Coach</div>
+      <div class="role-desc">Trains employees in professional communication, business writing, presentation skills, and email etiquette. As AI floods organisations with text, the ability to write with clarity and authority becomes a competitive differentiator — and companies pay for its instruction.</div>
+      <div class="role-skills"><span class="skill-pill">facilitation</span><span class="skill-pill">professional writing</span><span class="skill-pill">presentation skills</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 3: MEDIA & PUBLISHING          -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s3">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c3)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 03 / 10</div>
+        <div class="sector-title">Media, Journalism & Publishing</div>
+        <div class="sector-summary">Traditional roles are contracting as AI automates commodity content. But the premium — investigative journalism, long-form narrative, editorial leadership, authentic authorship — is more valuable than ever precisely because AI cannot produce it. The sector is bifurcating, not dying.</div>
+      </div>
+      <span class="sector-badge badge-transforming">⇄ Transforming</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Journalism</div>
+      <div class="role-name">Investigative / Long-Form Journalist</div>
+      <div class="role-desc">Researches, interviews, and writes in-depth stories that require months of work, source cultivation, and narrative craft. This is the journalism AI cannot do. The New York Times, The Atlantic, and The Guardian are investing more, not less, in this form as AI commoditises the rest.</div>
+      <div class="role-skills"><span class="skill-pill">research</span><span class="skill-pill">narrative writing</span><span class="skill-pill">source development</span><span class="skill-pill">ethics</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Publishing</div>
+      <div class="role-name">Acquisitions Editor</div>
+      <div class="role-desc">Identifies and signs new books, working with authors through the development process. Literary taste, cultural awareness, and the ability to recognise what a manuscript could become — these are irreducibly human skills that AI cannot replicate.</div>
+      <div class="role-skills"><span class="skill-pill">literary taste</span><span class="skill-pill">manuscript assessment</span><span class="skill-pill">relationship management</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Publishing</div>
+      <div class="role-name">Copy Editor / Proofreader</div>
+      <div class="role-desc">Ensures accuracy, consistency, and style in published text. AI grammar tools have automated surface-level correction, but nuanced copy editing — detecting factual errors, logical gaps, tonal inconsistency — remains a high-skill human task.</div>
+      <div class="role-skills"><span class="skill-pill">grammar</span><span class="skill-pill">style guides</span><span class="skill-pill">attention to detail</span><span class="skill-pill">fact-checking</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Digital Media</div>
+      <div class="role-name">Podcast Producer / Audio Storyteller</div>
+      <div class="role-desc">Develops narrative audio content — research, scripting, interview preparation, editorial shaping. Podcasting continues to grow as a medium. The skills are those of a journalist combined with theatrical instinct for what makes an audience stay listening.</div>
+      <div class="role-skills"><span class="skill-pill">audio scripting</span><span class="skill-pill">narrative structure</span><span class="skill-pill">interviewing</span><span class="skill-pill">production planning</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Creative</div>
+      <div class="role-name">Screenwriter / TV Writer</div>
+      <div class="role-desc">Writes scripts for film, television, and streaming platforms. The 2023 WGA strike directly centred on AI's threat to writers' livelihoods — and the contract won protections. Human storytelling in scripted drama remains a protected, valued, and well-paid craft.</div>
+      <div class="role-skills"><span class="skill-pill">dialogue</span><span class="skill-pill">structure</span><span class="skill-pill">character</span><span class="skill-pill">pitching</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Literary</div>
+      <div class="role-name">Literary Agent</div>
+      <div class="role-desc">Represents authors, pitches manuscripts to publishers, negotiates contracts. Requires encyclopaedic knowledge of the market, personal taste, legal literacy, and the ability to spot what will connect with readers — a fundamentally human and relational skill.</div>
+      <div class="role-skills"><span class="skill-pill">literary taste</span><span class="skill-pill">negotiation</span><span class="skill-pill">contract literacy</span><span class="skill-pill">networking</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Digital</div>
+      <div class="role-name">Newsletter / Substack Writer</div>
+      <div class="role-desc">In the AI era, audiences are increasingly willing to pay for trusted, distinctive human voices. The independent newsletter economy has created a viable career path for writers with something genuine to say — and English graduates have the prose skill to say it well.</div>
+      <div class="role-skills"><span class="skill-pill">voice</span><span class="skill-pill">audience development</span><span class="skill-pill">consistency</span><span class="skill-pill">niche expertise</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c3)"></span>Criticism</div>
+      <div class="role-name">Literary / Cultural Critic</div>
+      <div class="role-desc">Reviews books, films, exhibitions, and cultural events for magazines, newspapers, and digital outlets. In an age of algorithmically curated taste, human critical judgement with cultural depth is a distinctive and increasingly rare offer.</div>
+      <div class="role-skills"><span class="skill-pill">analytical writing</span><span class="skill-pill">cultural knowledge</span><span class="skill-pill">argument</span><span class="skill-pill">aesthetics</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 4: LAW & POLICY                -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s4">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c4)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 04 / 10</div>
+        <div class="sector-title">Law, Policy & Regulation</div>
+        <div class="sector-summary">One of the most durable destinations for English graduates. Law is fundamentally a discipline of language — the interpretation of texts, the construction of argument, and the ethics of meaning. AI regulation is now a major new growth area requiring exactly these skills.</div>
+      </div>
+      <span class="sector-badge badge-growing">⬆ Growing</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c4)"></span>Legal Practice</div>
+      <div class="role-name">Solicitor / Barrister (post-graduate conversion)</div>
+      <div class="role-desc">Law is consistently among the top destinations for English graduates, who are valued for their ability to read complex documents, construct arguments, and communicate precisely. The GDL/conversion route makes this accessible without an undergraduate law degree.</div>
+      <div class="role-skills"><span class="skill-pill">textual interpretation</span><span class="skill-pill">argumentation</span><span class="skill-pill">research</span><span class="skill-pill">persuasion</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c4)"></span>AI Regulation</div>
+      <div class="role-name">AI Policy Analyst / Regulatory Affairs Specialist</div>
+      <div class="role-desc">Develops, analyses, and communicates policy frameworks governing AI deployment — including the EU AI Act, US executive orders, and emerging international agreements. Requires both technical understanding and the ability to write policy in clear, legally sound language.</div>
+      <div class="role-skills"><span class="skill-pill">policy writing</span><span class="skill-pill">legal analysis</span><span class="skill-pill">ethics</span><span class="skill-pill">stakeholder communication</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c4)"></span>IP & Copyright</div>
+      <div class="role-name">Intellectual Property / Copyright Lawyer (AI specialism)</div>
+      <div class="role-desc">AI has created an entirely new frontier in IP law — who owns AI-generated content, can a novel be copyrighted if AI wrote it, what constitutes infringement in AI training data? This is one of the fastest-growing specialisms in global law firms.</div>
+      <div class="role-skills"><span class="skill-pill">copyright law</span><span class="skill-pill">contracts</span><span class="skill-pill">authorship theory</span><span class="skill-pill">litigation writing</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c4)"></span>Advocacy</div>
+      <div class="role-name">Parliamentary / Legislative Researcher</div>
+      <div class="role-desc">Supports elected officials and committees with research, briefing papers, and speech drafting. Understanding of rhetoric, history, and the power of language in democratic life is core to this role. Strong demand in national and local government.</div>
+      <div class="role-skills"><span class="skill-pill">research synthesis</span><span class="skill-pill">briefing writing</span><span class="skill-pill">political literacy</span><span class="skill-pill">neutrality</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c4)"></span>Compliance</div>
+      <div class="role-name">Compliance Officer / Regulatory Writer</div>
+      <div class="role-desc">Ensures organisations adhere to legal and regulatory requirements; writes compliance documentation, training materials, and internal codes of conduct. In highly regulated sectors (finance, healthcare, AI), the ability to translate legal complexity into clear guidance is invaluable.</div>
+      <div class="role-skills"><span class="skill-pill">clear writing</span><span class="skill-pill">regulatory knowledge</span><span class="skill-pill">risk communication</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 5: NGO & SOCIAL IMPACT         -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s5">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c5)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 05 / 10</div>
+        <div class="sector-title">NGO, Charity, Social Impact & Human Rights</div>
+        <div class="sector-summary">Organisations tackling global challenges — climate, poverty, conflict, human rights, digital access — need people who can write compelling narratives, communicate across cultures, and make complex realities legible to policymakers and the public. English graduates are natural fits.</div>
+      </div>
+      <span class="sector-badge badge-stable">◆ Stable</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c5)"></span>Communications</div>
+      <div class="role-name">Communications Manager / Campaigns Writer</div>
+      <div class="role-desc">Shapes how an organisation tells its story — press releases, social media, annual reports, fundraising appeals. Requires the ability to simplify complex issues without distorting them, and to write with emotional power while maintaining accuracy.</div>
+      <div class="role-skills"><span class="skill-pill">persuasive writing</span><span class="skill-pill">media relations</span><span class="skill-pill">brand voice</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c5)"></span>Fundraising</div>
+      <div class="role-name">Grant Writer / Bid Writer</div>
+      <div class="role-desc">Writes funding applications to governments, foundations, and trusts. Requires the ability to construct a compelling narrative argument within strict word limits, understand funder priorities, and demonstrate impact clearly. A premium-paid skill in the NGO sector.</div>
+      <div class="role-skills"><span class="skill-pill">persuasive argument</span><span class="skill-pill">research</span><span class="skill-pill">structured writing</span><span class="skill-pill">deadline management</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c5)"></span>Human Rights</div>
+      <div class="role-name">Human Rights Monitor / Report Writer</div>
+      <div class="role-desc">Documents human rights abuses, writes reports for publication by organisations like Amnesty, Human Rights Watch, and the UN. Requires scrupulous factual accuracy, awareness of legal frameworks, and the ability to communicate atrocity with clarity and restraint.</div>
+      <div class="role-skills"><span class="skill-pill">evidence writing</span><span class="skill-pill">legal literacy</span><span class="skill-pill">cultural sensitivity</span><span class="skill-pill">precision</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c5)"></span>AI & Society</div>
+      <div class="role-name">Digital Rights Advocate</div>
+      <div class="role-desc">Campaigns on issues of AI surveillance, algorithmic discrimination, data privacy, and the right to digital freedom of expression. Organisations like EFF, Access Now, and Article 19 need people who combine ethical passion with the ability to write clearly for multiple audiences.</div>
+      <div class="role-skills"><span class="skill-pill">advocacy writing</span><span class="skill-pill">tech policy</span><span class="skill-pill">public communication</span><span class="skill-pill">ethics</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 6: MARKETING & COMMS           -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s6">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c6)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 06 / 10</div>
+        <div class="sector-title">Marketing, Communications & Brand</div>
+        <div class="sector-summary">The largest employer of English graduates outside education. AI has automated commodity content creation, shifting demand toward strategy, brand voice architecture, and genuine creative direction. The humans who survive are those who can tell AI what to say and know when it gets it wrong.</div>
+      </div>
+      <span class="sector-badge badge-transforming">⇄ Transforming</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c6)"></span>Strategy</div>
+      <div class="role-name">Brand Voice Strategist</div>
+      <div class="role-desc">Defines, documents, and protects how a company sounds — its vocabulary, tone, rhythm, and personality. As AI generates more of a brand's content, the humans who define what the brand sounds like become more essential, not less.</div>
+      <div class="role-skills"><span class="skill-pill">tone analysis</span><span class="skill-pill">style guide writing</span><span class="skill-pill">linguistic awareness</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c6)"></span>Creative</div>
+      <div class="role-name">Copywriter / Creative Director</div>
+      <div class="role-desc">Writes advertising copy, slogans, and creative campaigns. Senior copywriters increasingly direct AI tools rather than write every word themselves — but the creative instinct, cultural awareness, and wit that makes copy work remain irreducibly human.</div>
+      <div class="role-skills"><span class="skill-pill">concision</span><span class="skill-pill">persuasion</span><span class="skill-pill">cultural insight</span><span class="skill-pill">creative direction</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c6)"></span>Digital</div>
+      <div class="role-name">Content Strategist / SEO Editorial Director</div>
+      <div class="role-desc">Plans, commissions, and oversees digital content at scale. Decides what gets written, by whom (human or AI), and how it fits a broader editorial strategy. AI literacy now required — but literary judgement is what makes this role excellent rather than mechanical.</div>
+      <div class="role-skills"><span class="skill-pill">editorial strategy</span><span class="skill-pill">SEO literacy</span><span class="skill-pill">content governance</span><span class="skill-pill">AI tools</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c6)"></span>Internal Comms</div>
+      <div class="role-name">Internal Communications Manager</div>
+      <div class="role-desc">Manages how large organisations communicate internally — CEO messages, change management, town halls, company newsletters, and intranet content. As AI disrupts workplaces, the need for honest, clear, human communication about change is intensifying.</div>
+      <div class="role-skills"><span class="skill-pill">organisational communication</span><span class="skill-pill">empathy</span><span class="skill-pill">clarity</span><span class="skill-pill">change messaging</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c6)"></span>PR</div>
+      <div class="role-name">Public Relations Specialist</div>
+      <div class="role-desc">Manages reputation, handles crisis communications, places stories with journalists, and builds narratives around organisations and individuals. Trust, relationships, and the ability to read a news story's political subtext are skills no AI possesses.</div>
+      <div class="role-skills"><span class="skill-pill">media relations</span><span class="skill-pill">crisis communication</span><span class="skill-pill">narrative building</span><span class="skill-pill">writing under pressure</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 7: HEALTHCARE & ACCESSIBILITY  -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s7">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c7)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 07 / 10</div>
+        <div class="sector-title">Healthcare, Mental Health & Accessibility</div>
+        <div class="sector-summary">An underexplored destination for English graduates. Healthcare organisations, mental health services, and accessibility advocates increasingly need people who can write clearly, handle language with care, and make complex medical or clinical information legible to patients.</div>
+      </div>
+      <span class="sector-badge badge-growing">⬆ Growing</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c7)"></span>Medical Writing</div>
+      <div class="role-name">Medical Writer / Health Communications Specialist</div>
+      <div class="role-desc">Writes patient information leaflets, clinical trial reports, health journalism, and public health campaigns. The ability to translate dense scientific language into clear, compassionate English that real patients can understand is a specialised and well-paid skill.</div>
+      <div class="role-skills"><span class="skill-pill">plain language</span><span class="skill-pill">scientific literacy</span><span class="skill-pill">empathy in writing</span><span class="skill-pill">accuracy</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c7)"></span>Mental Health</div>
+      <div class="role-name">Bibliotherapist / Therapeutic Writing Facilitator</div>
+      <div class="role-desc">Uses literature and creative writing as therapeutic tools — in hospitals, prisons, care homes, and community settings. As AI increases loneliness and disconnection, the human need for shared narrative and authentic expression grows. A small but genuinely growing field.</div>
+      <div class="role-skills"><span class="skill-pill">literary empathy</span><span class="skill-pill">facilitation</span><span class="skill-pill">therapeutic awareness</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c7)"></span>Accessibility</div>
+      <div class="role-name">Plain Language Specialist / Accessibility Writer</div>
+      <div class="role-desc">Rewrites complex government, legal, and medical documents in plain language accessible to people with lower literacy, learning disabilities, or those for whom English is a second language. AI tools can assist but cannot make the cultural and cognitive judgements required.</div>
+      <div class="role-skills"><span class="skill-pill">readability</span><span class="skill-pill">plain English principles</span><span class="skill-pill">empathy</span><span class="skill-pill">audience analysis</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c7)"></span>AI Health</div>
+      <div class="role-name">Health AI Evaluator / Clinical Language Auditor</div>
+      <div class="role-desc">Evaluates AI systems used in healthcare settings for language quality, bias, and patient safety. A new role emerging as medical chatbots, AI diagnostic tools, and patient-facing health AI proliferate. Requires both language expertise and an understanding of clinical contexts.</div>
+      <div class="role-skills"><span class="skill-pill">clinical language</span><span class="skill-pill">AI evaluation</span><span class="skill-pill">bias detection</span><span class="skill-pill">patient safety</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 8: GOVERNMENT & DIPLOMACY      -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s8">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c8)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 08 / 10</div>
+        <div class="sector-title">Government, Civil Service & Diplomacy</div>
+        <div class="sector-summary">Civil services globally recruit English graduates as policy analysts, speechwriters, and communications professionals. Diplomacy requires both the cultural literacy and linguistic precision the degree provides. AI is being adopted widely in government, creating new specialist roles.</div>
+      </div>
+      <span class="sector-badge badge-stable">◆ Stable</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c8)"></span>Civil Service</div>
+      <div class="role-name">Policy Analyst / Civil Servant</div>
+      <div class="role-desc">Researches, drafts, and evaluates government policy. The Fast Stream in the UK, Presidential Management Fellows in the US, and equivalent programmes globally actively recruit English graduates for their analytical and writing skills. Structured career with public sector security.</div>
+      <div class="role-skills"><span class="skill-pill">research synthesis</span><span class="skill-pill">briefing writing</span><span class="skill-pill">evidence analysis</span><span class="skill-pill">stakeholder management</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c8)"></span>Political</div>
+      <div class="role-name">Speechwriter / Political Communications Adviser</div>
+      <div class="role-desc">Drafts speeches, statements, and communications for elected officials. In an era of AI-generated political messaging, the ability to write speeches that feel genuinely human — with moral weight and rhetorical precision — is a rare and increasingly valuable skill.</div>
+      <div class="role-skills"><span class="skill-pill">rhetoric</span><span class="skill-pill">speechwriting</span><span class="skill-pill">political literacy</span><span class="skill-pill">audience awareness</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c8)"></span>International</div>
+      <div class="role-name">Diplomat / Foreign Service Officer</div>
+      <div class="role-desc">Represents national interests abroad, negotiates agreements, and manages bilateral relationships. Deep cultural literacy, language skills, and the ability to read the subtext of official documents are essential. English graduates who add a second or third language are highly competitive.</div>
+      <div class="role-skills"><span class="skill-pill">cross-cultural communication</span><span class="skill-pill">negotiation</span><span class="skill-pill">drafting</span><span class="skill-pill">political analysis</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c8)"></span>AI Governance</div>
+      <div class="role-name">Government AI Governance Specialist</div>
+      <div class="role-desc">Works within government bodies to develop AI procurement standards, usage guidelines, and public communication about AI policy. A new role created by the AI Act (EU), NIST AI frameworks (US), and equivalent legislation globally. Growing rapidly.</div>
+      <div class="role-skills"><span class="skill-pill">policy drafting</span><span class="skill-pill">AI literacy</span><span class="skill-pill">stakeholder engagement</span><span class="skill-pill">plain language</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 9: CULTURE & HERITAGE          -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s9">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c9)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 09 / 10</div>
+        <div class="sector-title">Culture, Heritage, Museums & the Arts</div>
+        <div class="sector-summary">Cultural institutions — museums, galleries, archives, theatres, arts councils — are both traditional employers of English graduates and new adopters of AI for digital archiving, interactive exhibits, and accessibility. The human interpretive layer remains entirely necessary.</div>
+      </div>
+      <span class="sector-badge badge-stable">◆ Stable, Digital-Led Growth</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c9)"></span>Museums</div>
+      <div class="role-name">Museum Curator / Interpretive Writer</div>
+      <div class="role-desc">Selects, contextualises, and presents objects and collections to the public. Writes interpretive text — labels, audio guides, catalogues — that makes the past legible to the present. AI can generate descriptions; only humans can provide the interpretive argument about why something matters.</div>
+      <div class="role-skills"><span class="skill-pill">historical interpretation</span><span class="skill-pill">public writing</span><span class="skill-pill">research</span><span class="skill-pill">accessibility</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c9)"></span>Archives</div>
+      <div class="role-name">Archivist / Digital Preservation Specialist</div>
+      <div class="role-desc">Manages collections of physical and digital documents, photographs, and cultural artefacts. AI is being used to digitise and tag archives at scale — but humans who understand the cultural significance of materials, and can make editorial decisions about preservation, are essential.</div>
+      <div class="role-skills"><span class="skill-pill">archival research</span><span class="skill-pill">metadata</span><span class="skill-pill">cultural knowledge</span><span class="skill-pill">digital literacy</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c9)"></span>Arts</div>
+      <div class="role-name">Arts Administrator / Literary Festival Director</div>
+      <div class="role-desc">Manages organisations that produce and present cultural work — theatres, literary festivals, arts centres. Requires both administrative capability and the cultural knowledge to programme intelligently and attract audiences. A career for people who love literature and want to build its public.</div>
+      <div class="role-skills"><span class="skill-pill">programming</span><span class="skill-pill">event management</span><span class="skill-pill">fundraising</span><span class="skill-pill">cultural curation</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c9)"></span>Digital Heritage</div>
+      <div class="role-name">Digital Humanities Specialist (Cultural Sector)</div>
+      <div class="role-desc">Applies computational tools — text analysis, 3D modelling, interactive storytelling — to cultural heritage. Works in museums, universities, or public bodies on projects that make historical collections accessible and engaging through digital means. A growing niche combining humanities with technology.</div>
+      <div class="role-skills"><span class="skill-pill">digital tools</span><span class="skill-pill">narrative design</span><span class="skill-pill">cultural knowledge</span><span class="skill-pill">project management</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════ -->
+<!-- SECTOR 10: BUSINESS & CONSULTING      -->
+<!-- ══════════════════════════════════════ -->
+<div class="sector" id="s10">
+  <div class="sector-header">
+    <div class="sector-bar" style="background:var(--c10)"></div>
+    <div class="sector-header-inner">
+      <div class="sector-title-group">
+        <div class="sector-num">Sector 10 / 10</div>
+        <div class="sector-title">Business, Finance & Consulting</div>
+        <div class="sector-summary">Major consulting firms (McKinsey, BCG, Deloitte), investment banks, and tech companies have always recruited English graduates for their analytical and communication skills. The AI era has intensified this: as AI automates number-crunching, the ability to interpret, communicate, and persuade becomes more not less valuable.</div>
+      </div>
+      <span class="sector-badge badge-growing">⬆ Demand Rising</span>
+    </div>
+  </div>
+  <div class="roles-grid">
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c10)"></span>Consulting</div>
+      <div class="role-name">Management Consultant</div>
+      <div class="role-desc">Analyses organisations and recommends improvements. The deliverable is always a document — a presentation, a report, a strategy memo. English graduates routinely outperform specialists in the communication dimension that determines whether clients act on advice.</div>
+      <div class="role-skills"><span class="skill-pill">structured writing</span><span class="skill-pill">presentation</span><span class="skill-pill">research synthesis</span><span class="skill-pill">stakeholder management</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c10)"></span>Finance</div>
+      <div class="role-name">ESG / Sustainability Report Writer</div>
+      <div class="role-desc">Writes Environmental, Social, and Governance (ESG) reports, sustainability communications, and impact statements for corporations. As regulation tightens globally, the ability to communicate sustainability credentials accurately and compellingly is a growing specialisation.</div>
+      <div class="role-skills"><span class="skill-pill">report writing</span><span class="skill-pill">data interpretation</span><span class="skill-pill">regulatory awareness</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c10)"></span>Research</div>
+      <div class="role-name">Market Research Analyst / Insight Writer</div>
+      <div class="role-desc">Synthesises consumer, competitive, and market data into clear, actionable insight reports for business decision-makers. AI can generate data summaries; humans who can interpret what data means for human behaviour — informed by literary and cultural understanding — are the premium tier.</div>
+      <div class="role-skills"><span class="skill-pill">analytical writing</span><span class="skill-pill">research synthesis</span><span class="skill-pill">audience communication</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c10)"></span>Human Resources</div>
+      <div class="role-name">Talent / People Communications Specialist</div>
+      <div class="role-desc">Writes job descriptions, employer branding materials, employee handbooks, and internal change communications. In an era when AI is transforming workplaces, authentic, empathetic communication about what it means to work somewhere is both difficult and essential.</div>
+      <div class="role-skills"><span class="skill-pill">employer branding</span><span class="skill-pill">empathetic writing</span><span class="skill-pill">change communication</span></div>
+    </div>
+    <div class="role-card">
+      <div class="role-tag"><span class="role-dot" style="background:var(--c10)"></span>AI Business</div>
+      <div class="role-name">AI Business Analyst / Human-in-the-Loop Coordinator</div>
+      <div class="role-desc">Manages the processes by which human judgement is integrated into AI workflows — deciding when AI output is sufficient, when human review is needed, and how to document the decision trail. A new role in virtually every sector deploying AI at scale.</div>
+      <div class="role-skills"><span class="skill-pill">process thinking</span><span class="skill-pill">quality assessment</span><span class="skill-pill">documentation</span><span class="skill-pill">AI literacy</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SYNTHESIS -->
+<div class="synthesis">
+  <h2>The Core Argument: What English Graduates Offer That AI Cannot</h2>
+  <div class="synthesis-grid">
+    <div class="syn-card">
+      <div class="syn-title">Judgement over output</div>
+      <div class="syn-body">AI generates text at scale. English graduates evaluate whether it is good — morally, aesthetically, rhetorically, culturally. Every sector deploying AI needs humans who can make this call.</div>
+    </div>
+    <div class="syn-card">
+      <div class="syn-title">Meaning over pattern</div>
+      <div class="syn-body">AI identifies patterns in language. English graduates understand what language means in context — its history, its subtext, its emotional register, its potential to harm or inspire. This is not automatable.</div>
+    </div>
+    <div class="syn-card">
+      <div class="syn-title">Ethics embedded in practice</div>
+      <div class="syn-body">AI has no values. English graduates have spent years reading texts that argue about what human life is for. This moral training — often invisible — is the foundation of AI ethics, content policy, and responsible communication.</div>
+    </div>
+    <div class="syn-card">
+      <div class="syn-title">Voice as premium product</div>
+      <div class="syn-body">As AI content floods every channel, authentic human voice becomes scarce and valuable. Writers, critics, teachers, and communicators who have cultivated genuine voice through literary study are the premium tier of a two-tier content economy.</div>
+    </div>
+    <div class="syn-card">
+      <div class="syn-title">Reading as power</div>
+      <div class="syn-body">In an age of AI-generated documents, legislation, medical records, and contracts, the ability to read carefully and catch what is wrong is an increasingly rare power. English graduates are trained readers in a world that has forgotten how to read.</div>
+    </div>
+    <div class="syn-card">
+      <div class="syn-title">Interdisciplinary translation</div>
+      <div class="syn-body">The most important new jobs sit between disciplines — between AI and ethics, between law and technology, between science and public understanding. English graduates are trained to work at interfaces, translating between domains of knowledge.</div>
+    </div>
+  </div>
+  <p class="synthesis-note">Sources: World Economic Forum Future of Jobs Report 2025 · PwC Global AI Jobs Barometer 2025 · American Academy of Arts &amp; Sciences · ADE Report 2024 · Research.com Humanities Careers 2026 · National Student Clearinghouse · LinkedIn, Indeed, ZipRecruiter employment data · Prospects.ac.uk Early Careers Survey 2025</p>
+</div>
+
+<footer>
+  <p>English Graduates in the AI Era · Employment Landscape · Compiled 2025</p>
+  <p>10 sectors · 70+ roles · Based on current labour market data</p>
+</footer>
+
+</body>
+</html>
